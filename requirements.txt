@@ -1,0 +1,9 @@
+# Backend (model + image handling)
+torch>=2.2
+torchvision>=0.17
+numpy
+opencv-python-headless
+pydicom
+pillow
+# Frontend
+streamlit>=1.35

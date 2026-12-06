@@ -1,0 +1,14 @@
+{
+  "name": "ResNet18 | fine-tune last block + deeper head",
+  "arch": "resnet18",
+  "head_kind": "deep",
+  "dropout": 0.5,
+  "img_size": 128,
+  "classes": [
+    "No pneumonia",
+    "Pneumonia"
+  ],
+  "threshold_default": 0.5,
+  "threshold_screening": 0.46063998341560364,
+  "source": "torchvision ImageNet pre-trained weights, fine-tuned on RSNA pneumonia (20% subset)"
+}
